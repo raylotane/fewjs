@@ -1,0 +1,21 @@
+{
+  "name": "few",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "few": "bin/few.js"
+  },
+  "scripts": {
+    "start": "clear && npm run build && npm run test",
+    "build": "father build",
+    "dev": "father dev",
+    "test": "node dist/cli version"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "vite": "^7.1.2"
+  }
+}
